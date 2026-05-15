@@ -5,13 +5,13 @@ This project aims to detect faults in dc motors using TFlite Micro deployed on a
 
 ### Structure of repo
 1. arduino: contains arduino sketch AND tflite model files inside the sketch
-2. data: contains the bin files for vibration data manually collected
+2. bin files for vibration data manually collected
 3. notebooks: contains the training, evaluating, and conversion code
 4. report: contains the final report
 5. results: contains figures used in the report
 
 ### Collected data (.bin) files are in repo
-download the data file and move them to your google drive, IMPORTANT: do not put the data folder as is in your google drive, instead, copy the bin files inside and and paste them in your google drive
+download the bin files and move them to your google drive
 
 ### Run notebooks
 
