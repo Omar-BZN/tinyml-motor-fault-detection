@@ -1,0 +1,12 @@
+# Requirements for Vibration_VariableRPM_3Class.ipynb
+# Motor fault detection pipeline using MPU-6500 accelerometer data
+ 
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+joblib
+tensorflow
+
