@@ -1,7 +1,7 @@
 ### TinyML Vibration/Acoustic Motor Fault Detection
 ### Omar Naqaweh b00093401
 
-This project aims to detect faults in dc motors using TFlite Micro deployed on an Arduino Nano Sense kit. Anomaly detection is used to differentiate normal operating conditions of the motor from various faults (e.g. loose mount, imbalanced weight, misalignment). Multiclass classification is also a long term task.
+This project aims to detect faults in dc motors using TFlite Micro deployed on an Arduino Nano Sense kit. Anomaly detection is used to differentiate normal operating conditions of the motor from various faults (e.g. loose mount, imbalanced weight, misalignment). After an anomaly is detected, a multi-class classifier is run to determine the type of fault.
 
 ### Structure of repo
 1. arduino: contains arduino sketch AND tflite model files inside the sketch
