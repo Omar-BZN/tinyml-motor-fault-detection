@@ -3,7 +3,7 @@
 On-device fault detection for a brushed DC motor, running entirely on an Arduino Nano 33 BLE Sense Rev2 (Arm Cortex-M4F) with TensorFlow Lite for Microcontrollers. The board samples vibration at 1 kHz, extracts 45 time- and frequency-domain features per 2-second window, and runs a two-stage pipeline: an autoencoder decides whether the motor is faulty, and only then a classifier names the fault (imbalance, looseness or misalignment). No network connection is needed.
 
 ![Test rig](results/rig.jpg)
-
+*775 DC motor belt-coupled to a generator; MPU-6500 epoxied to the motor housing; Nano 33 BLE Sense Rev2 on a Grove shield; PWM speed controller; power resistors as generator load.*
 
 ## Results at a glance
 
